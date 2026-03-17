@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CreditCard - 2572022</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card-container">
+        <div class="circle circle-1"></div>
+        <div class="circle circle-2"></div>
+        
+        <div class="bank-name">MYBANK</div>
+        <div class="chip"></div>
+        <div class="card-number">4521 .... .... 8834</div>
+        
+        <div class="footer-info">
+            <div class="info-group">
+                <span class="label">CARD HOLDER</span>
+                <span class="value">VINCENTCIUS HELKE PALAR</span>
+            </div>
+            <div class="info-group">
+                <span class="label">EXPIRES</span>
+                <span class="value">12/28</span>
+            </div>
+            <div class="visa-logo">VISA</div>
+        </div>
+    </div>
+</body>
+</html>
+.card-container {
+    width: 400px;
+    height: 250px;
+    background-color: #1e2761; /* */
+    border-radius: 15px;
+    position: relative; /* */
+    overflow: hidden;
+    color: white;
+    padding: 20px;
+}
+
+.circle {
+    position: absolute; /* */
+    background-color: #ffffff1a; /* */
+    border-radius: 50%;
+}
+
+.circle-1 { width: 200px; height: 200px; top: -50px; right: -50px; }
+.circle-2 { width: 150px; height: 150px; bottom: -40px; left: -20px; }
+
+.chip {
+    width: 50px;
+    height: 40px;
+    background-color: #f5d061; /* */
+    border-radius: 8px;
+    position: absolute; top: 20px; right: 20px;
+}
+
+.bank-name { position: absolute; top: 20px; left: 20px; font-weight: bold; }
+
+.card-number {
+    position: absolute;
+    top: 50%;
+    left: 20px;
+    transform: translateY(-50%);
+    font-family: 'Courier New', Courier, monospace; /* */
+    font-size: 24px;
+}
+
+.footer-info {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    right: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.info-group {
+    display: flex;
+    flex-direction: column; /* */
+}
+
+.label { font-size: 10px; color: #aaaaaa; }
+.value { font-size: 14px; font-weight: bold; }
